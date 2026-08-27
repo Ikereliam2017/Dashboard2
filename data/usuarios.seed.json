@@ -1,0 +1,24 @@
+[
+  {
+    "id": "u1",
+    "nombre": "Admin Burche",
+    "correo": "admin@burche.com",
+    "password_plain": "admin123",
+    "rol": "administrador",
+    "estado": "activo",
+    "foto": "",
+    "ultimoAcceso": null,
+    "creado": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "u2",
+    "nombre": "Vendedor Demo",
+    "correo": "vendedor@burche.com",
+    "password_plain": "vendedor123",
+    "rol": "vendedor",
+    "estado": "activo",
+    "foto": "",
+    "ultimoAcceso": null,
+    "creado": "2026-02-10T00:00:00.000Z"
+  }
+]
